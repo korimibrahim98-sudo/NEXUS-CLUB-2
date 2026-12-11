@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- NEXUS_EARLY_AUTH_GATE: يحافظ على نظام الدخول التجريبي الحالي -->
+    <script>
+    (function () {
+      document.documentElement.style.visibility = 'hidden';
+      var hasSession = false;
+      try { hasSession = Boolean(sessionStorage.getItem('nexus_demo_session_v1')); } catch (error) {}
+      if (!hasSession) {
+        var next = location.pathname + location.search + location.hash;
+        location.replace('login.html?next=' + encodeURIComponent(next));
+        return;
+      }
+      document.documentElement.style.visibility = 'visible';
+    })();
+    </script>
+    <title>NEXUS Blog | NEXUS University Club</title>
+    <meta name="description" content="Ideas, articles, stories, and updates from the NEXUS community.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/extra-pages.css">
+    <script src="../js/navigation.js" defer></script>
+    <script src="../js/animations.js" defer></script>
+    <script src="../js/main.js" defer></script>
+    <script src="../js/auth.js?v=11" defer></script>
+</head>
+<body>
+    <div class="background-effects">
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+        <div class="grid-overlay"></div>
+    </div>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">N</span>
+                <span class="logo-text">NEXUS<span>.</span></span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="departments.html">Departments</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="members.html">Members</a></li>
+                    <li><a href="quest.html">Club Quest</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="academy.html">NEXUS Academy</a></li>
+                    <li><a href="blog.html">NEXUS Blog</a></li>
+                    <li class="auth-login-item"><a href="login.html">Login</a></li>
+                </ul>
+            </nav>
+            <a href="join.html" class="nav-join">Join Us <span>↗</span></a>
+        </div>
+    </header>
+
+    <main class="nexus-extra-page">
+        <section class="extra-hero container">
+            <span class="section-label">NEXUS BLOG</span>
+            <h1>Ideas worth sharing. Stories worth reading.</h1>
+            <p>Ideas, articles, stories, and updates from the NEXUS community.</p>
+            <div class="extra-content-placeholder">
+                <span class="placeholder-icon">✦</span>
+                <h2>NEXUS Blog Content Area</h2>
+                <p>This page is ready for your blog content. Add articles, news, tutorials, interviews, and community stories here.</p>
+                <span class="placeholder-hint">READY FOR YOUR CONTENT</span>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">N</span>
+                <span class="logo-text">NEXUS<span>.</span></span>
+            </a>
+            <p>Think Together. Build Together.</p>
+            <span class="footer-copy">© 2026 NEXUS University Club. All rights reserved.</span>
+        </div>
+    </footer>
+</body>
+</html>
